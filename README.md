@@ -13,6 +13,17 @@
   </a>
 </p>
 
+## 🗂️ 仓库导航
+
+> 智能体请从 [`AGENTS.md`](AGENTS.md) 开始读取。
+
+- [身份与沟通风格](profile/identity.md)
+- [技术与工程偏好](profile/preferences.md)
+- [协作方式](profile/working-style.md)
+- [项目索引](projects/INDEX.md)
+- [长期决策](memory/decisions.md)
+- [经验与踩坑](memory/lessons.md)
+
 ---
 
 ## 🧭 关于我
